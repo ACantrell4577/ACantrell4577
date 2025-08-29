@@ -1,16 +1,20 @@
-## Hi there 👋
+# Adam Cantrell | BACS Major
 
-<!--
-**ACantrell4577/ACantrell4577** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Known programming languages
+- Java
+- C++
 
-Here are some ideas to get you started:
+## Accomplishments
+- NASA Hunch finalist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Other Skills
+- Learning Japanese
+- Json
+- HTML/CSS
+
+## Active Projects
+### - DnD Character Creator
+A simple text based character creator where I can manage my dnd characters in an environment I know.
+while also pushing myself to incorperate GUI
+### - Data Structures & Alg projects
+Projects for one of my college classes that uses C++ a programming language I havent used in many years.
